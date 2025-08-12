@@ -1,0 +1,252 @@
+/* Estilos para a página de meus pedidos */
+.page-title {
+    text-align: center;
+    margin: 2rem 0;
+    color: #333;
+}
+
+.order-status-filter {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.btn-filter {
+    padding: 0.5rem 1rem;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-filter.active {
+    background: #444444;
+    color: white;
+    border-color: #007bff;
+}
+
+.orders-list {
+    margin-bottom: 3rem;
+}
+
+.order-card {
+    border: 1px solid #ddd;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.order-id {
+    font-weight: bold;
+    color: #555;
+}
+
+.order-date {
+    color: #777;
+    font-size: 0.9rem;
+}
+
+.order-status {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.status-aprovado {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-comprado {
+    background-color: #cce5ff;
+    color: #004085;
+}
+
+.status-pendente {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-pago {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-liberado {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+.status-em_desenvolvimento {
+    background-color: #e2e3e5;
+    color: #383d41;
+}
+
+.status-cancelado {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-concluido {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+.order-total {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: right;
+    margin-top: 1rem;
+}
+
+.order-items {
+    margin-top: 1rem;
+}
+
+.order-item {
+    display: flex;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #f5f5f5;
+}
+
+.order-item:last-child {
+    border-bottom: none;
+}
+
+.item-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    margin-right: 1rem;
+}
+
+.item-details {
+    flex-grow: 1;
+}
+
+.item-name {
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+.item-price {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.loading-spinner {
+    text-align: center;
+    padding: 2rem;
+}
+
+.no-orders {
+    text-align: center;
+    padding: 3rem;
+    color: #777;
+}
+
+.order-details p {
+    color: #666;
+    margin-bottom: 0;
+}
+
+.order-actions {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+}
+
+.order-details h5 {
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.btn-action {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.9rem;
+}
+
+.order-timeline {
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eee;
+}
+
+.timeline-title {
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.timeline-item {
+    display: flex;
+    margin-bottom: 0.8rem;
+}
+
+.timeline-date {
+    width: 120px;
+    color: #777;
+    font-size: 0.85rem;
+}
+
+.timeline-action {
+    flex-grow: 1;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.timeline-action:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    background: #007bff;
+}
+
+.timeline-action:after {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 15px;
+    bottom: -15px;
+    width: 2px;
+    background: #ddd;
+}
+
+.timeline-item:last-child .timeline-action:after {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .order-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .order-status {
+        align-self: flex-start;
+    }
+    
+    .order-item {
+        flex-direction: column;
+    }
+    
+    .item-image {
+        margin-bottom: 0.5rem;
+    }
+}

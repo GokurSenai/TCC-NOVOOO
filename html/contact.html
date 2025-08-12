@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../static/css/index.css">
+    <link rel="stylesheet" href="../static/css/cabecalho.css">
+</head>
+
+<body>
+    <main>
+        <section class="hero" name="white">
+            <div class="hero-content">
+                <form id="contactForm" class="form-container" action="https://formspree.io/f/mrbgpnea" method="POST">
+                    <div class="form-group">
+                        <label for="usuario">Nome Completo:</label>
+                        <input type="text" id="usuario" name="usuario" placeholder="Digite seu nome" maxlength="100"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-Mail:</label>
+                        <input type="email" id="email" name="email" placeholder="Digite seu e-mail" maxlength="100"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Número:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Digite seu número" minlength="14"
+                            maxlength="15" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comentario">Digite sua mensagem:</label>
+                        <textarea id="comentario" name="comentario" rows="5" cols="30"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="receber-noticias">Receber Notícias</label>
+                        <input type="checkbox" id="receber-noticias" name="receber-noticias" checked>
+                    </div>
+
+
+                    <div>
+                        <button type="reset" class="btn btn-primary btn-play">Limpar</button>
+                        <button type="submit" id="submitButton" class="btn btn-primary btn-play">Enviar</button>
+                    </div>
+
+                </form>
+            </div>
+        </section>
+        <section class="hero" name="gray">
+            <div class="hero-content">
+                <h1 style="font-family: Pangram">Deseja entrar em contato com o suporte invés disso?</h1>
+                <hr>
+                <a href="./suporte.html" class="btn btn-primary btn-play">CLIQUE AQUI!</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container container-fluid">
+            <div class="footer-sections d-flex justify-content-between flex-wrap">
+                <div class="footer-follow">
+                    <h4>Siga-nos</h4>
+                    <ul class="social-links d-flex">
+                        <a href="https://instagram.com/_felipehz"><img src="../static/svgs/instagram.svg"
+                                alt="Instagram"></a>
+                        <a href="https://github.com/GokurSenai"><img src="../static/svgs/github.svg" alt="Github"></a>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>📱 4124 1245</li>
+                        <li>📧 contato@barbearia.com</li>
+                    </ul>
+                </div>
+            </div>
+            <p>&copy; 2024 Razor Realm. Todos os direitos reservados.</p>
+            <p>Desenvolvido pela equipe Razor Realm Senai.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap-->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <script src="../static/js/form.js"></script>
+    <script src="../static/js/cookies.js"></script>
+    <script src="../static/js/globals.js"></script>
+    <script src="../static/js/header.js"></script>
+    <script src="../static/js/auth.js"></script>
+    <script src="../static/js/index.js"></script>
+</body>
+
+</html>

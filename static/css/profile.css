@@ -1,0 +1,83 @@
+.profile-section {
+  background-color: #111;
+  color: white;
+  border-radius: 8px;
+  padding: 40px 30px;
+  margin-top: 50px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.profile-photo {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 30px;
+  border: 4px solid #007bff;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgb(0 0 0 / 0.2);
+}
+
+.profile-photo:hover {
+  border: 4px solid #ff0000;
+  transform: scale(1.05);
+}
+
+.profile-name {
+  font-family: Pangram, sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.profile-info {
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+.btn-logout {
+  background-color: #d10000;
+  border: none;
+  color: white;
+  padding: 10px 25px;
+  font-weight: 600;
+  margin-top: 30px;
+  transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+  background-color: #a50000;
+  transform: scale(1.05);
+}
+
+.btn-action {
+  width: 100%;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  border-radius: 0;
+  padding: 15px;
+  transition: all 0.3s ease;
+}
+
+.btn-cart {
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+.btn-cart:hover {
+  background-color: #0056b3;
+}
+
+.btn-orders {
+  background-color: #6c757d;
+  color: white;
+  border: none;
+}
+
+.btn-orders:hover {
+  background-color: #545b62;
+}

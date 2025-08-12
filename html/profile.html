@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Perfil</title>
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="../static/css/index.css" />
+    <link rel="stylesheet" href="../static/css/cabecalho.css" />
+    <link rel="stylesheet" href="../static/css/profile.css" />
+  </head>
+
+  <body>
+    <main class=".container-fluid">
+      <!-- Seção de perfil -->
+      <div
+        class="profile-section d-flex flex-column w-100 align-items-center justify-content-center"
+      >
+        <a href="./profile.html"
+          ><img
+            src="https://i.pravatar.cc/150?img=12"
+            alt="Foto de Perfil"
+            class="profile-photo"
+            id="profile-photo"
+        /></a>
+        <div
+          class="d-flex flex-column justify-content-center align-items-center text-center"
+        >
+          <h1 id="profile-name" class="profile-name">Felipe</h1>
+          <p id="profile-email" class="profile-info mb-1">📧 felipe@email.com</p>
+          <p id="profile-number" class="profile-info mb-1">📱 +55 (11) 91234-5678</p>
+          <p id="profile-created" class="profile-info">🗓️ Membro desde: Janeiro 2024</p>
+          <button type="button" id="logout-btn" class="btn btn-logout">Logout</button>
+        </div>
+      </div>
+
+      <!-- Seção inferior com botões -->
+      <section class="hero" name="white">
+        <h1>Opções de Usuário</h1>
+        <br /><br />
+        <div class="hero-content">
+          <div
+            class="col-md-8 mx-auto d-flex flex-column justify-content-center"
+          >
+            <a href="./carrinho.html" class="btn btn-action btn-cart"
+              >🛒 Acessar Carrinho</a
+            >
+            <a href="./meus-pedidos.html" class="btn btn-action btn-orders"
+              >📦 Meus Pedidos</a
+            >
+            <a href="./suporte.html" class="btn btn-action btn-orders"
+              >✉ Suporte</a
+            >
+
+          </div>
+         
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-container container-fluid">
+        <div class="footer-sections d-flex justify-content-between flex-wrap">
+          <div class="footer-follow">
+            <h4>Siga-nos</h4>
+            <ul class="social-links d-flex">
+              <a href="https://instagram.com/_felipehz">
+                <img src="../static/svgs/instagram.svg" alt="Instagram"
+              /></a>
+              <a href="https://github.com/GokurSenai">
+                <img src="../static/svgs/github.svg" alt="Github"
+              /></a>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4>Contato</h4>
+            <ul>
+              <li>📱 4124 1245</li>
+              <li>📧 contato@barbearia.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <p>&copy; 2024 Razor Realm. Todos os direitos reservados.</p>
+        <p>Desenvolvido pela equipe Razor Realm Senai.</p>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS e dependências -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <!-- Scripts-->
+    <script src="../static/js/cookies.js"></script>
+    <script src="../static/js/globals.js"></script>
+    <script src="../static/js/header.js"></script>
+    <script src="../static/js/auth.js"></script>
+    <script src="../static/js/profile.js"></script>
+    <script src="../static/js/index.js"></script>
+  </body>
+</html>

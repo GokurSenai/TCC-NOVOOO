@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encomendas</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../static/css/index.css">
+  <link rel="stylesheet" href="../static/css/cabecalho.css">
+</head>
+
+<body>
+  <main class=".container-fluid">
+    <section class="hero" name="white">
+      <div class="hero-content">
+        <h1>Painel de Encomendas</h1>
+        <table id="tabela-encomendas">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>ID do Usuário</th>
+              <th>Usuário</th>
+              <th>Email</th>
+              <th>Telefone</th>
+              <th>Título</th>
+              <th>Descrição</th>
+              <th>Status</th>
+              <th>Data</th>
+              <th>Ação</th>
+            </tr>
+          </thead>
+          <tbody id="corpo-tabela-encomendas"></tbody>
+        </table>
+        <h1>Logs das encomendas</h1>
+        <table id="tabela-encomendas">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>ID do Usuário</th>
+              <th>Usuário</th>
+              <th>Email</th>
+              <th>Telefone</th>
+              <th>Ação</th>
+              <th>Descrição</th>
+              <th>Data</th>
+            </tr>
+          </thead>
+          <tbody id="corpo-log-encomendas"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container container-fluid">
+      <div class="footer-sections d-flex justify-content-between flex-wrap">
+        <div class="footer-follow">
+          <h4>Siga-nos</h4>
+          <ul class="social-links d-flex">
+            <a href="https://instagram.com/_felipehz">
+              <img src="../static/svgs/instagram.svg" alt="Instagram" /></a>
+            <a href="https://github.com/GokurSenai">
+              <img src="../static/svgs/github.svg" alt="Github" /></a>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contato</h4>
+          <ul>
+            <li>📱 4124 1245</li>
+            <li>📧 contato@barbearia.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <p>&copy; 2024 Razor Realm. Todos os direitos reservados.</p>
+      <p>Desenvolvido pela equipe Razor Realm Senai.</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap-->
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+  <!-- Scripts-->
+  <script src="../static/js/cookies.js"></script>
+  <script src="../static/js/globals.js"></script>
+  <script src="../static/js/header.js"></script>
+  <script src="../static/js/auth.js"></script>
+  <script src="../static/js/index.js"></script>
+  <script src="../static/js/adminEncomendas.js"></script>
+</body>
+
+</html>

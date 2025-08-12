@@ -1,0 +1,143 @@
+/* Container principal */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    padding: 2rem;
+}
+
+/* Card de autenticação */
+.auth-card {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Cabeçalho do card */
+.auth-header {
+    background-color: #343a40;
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.auth-title {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+/* Corpo do card */
+.auth-body {
+    padding: 2rem;
+    background-color: white;
+}
+
+/* Formulários */
+.auth-form {
+    margin-bottom: 1.5rem;
+}
+
+.auth-form-group {
+    margin-bottom: 1.25rem;
+}
+
+.auth-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #495057;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: border-color 0.15s;
+}
+
+.auth-input:focus {
+    border-color: #80bdff;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Mensagens de erro */
+.auth-error {
+    display: none;
+    margin-top: 1rem;
+    padding: 0.75rem;
+    border-radius: 4px;
+}
+
+/* Rodapé do card */
+.auth-footer {
+    padding: 1.5rem;
+    background-color: #f8f9fa;
+    text-align: center;
+    border-top: 1px solid #e9ecef;
+}
+
+/* Links alternativos */
+.auth-alternate-link {
+    color: #007bff;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.auth-alternate-link:hover {
+    text-decoration: underline;
+}
+
+/* Botões */
+.auth-btn {
+    padding: 0.5rem 1.5rem;
+    border-radius: 4px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.auth-btn-primary {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
+}
+
+.auth-btn-primary:hover {
+    background-color: #0069d9;
+    transform: scale(1.1);
+}
+
+.auth-btn-secondary {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    margin-right: 0.5rem;
+    transition: background-color 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
+}
+
+.auth-btn-secondary:hover {
+    transform: scale(1.1);
+    background-color: #5a6268;
+}
+
+/* Layout responsivo */
+@media (max-width: 576px) {
+    .auth-container {
+        padding: 1rem;
+    }
+    
+    .auth-body {
+        padding: 1.5rem;
+    }
+}

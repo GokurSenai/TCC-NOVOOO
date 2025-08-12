@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="../static/css/index.css" />
+  <link rel="stylesheet" href="../static/css/cabecalho.css" />
+  <link rel="stylesheet" href="../static/css/auth.css" />
+</head>
+
+<body>
+  <main class="auth-container">
+    <div class="auth-card">
+      <div class="auth-header">
+        <h1 class="auth-title">Criar Conta</h1>
+      </div>
+      <div class="auth-body">
+        <form id="cadastroForm" class="auth-form">
+          <div class="auth-form-group">
+            <label for="nomeCadastro" class="auth-label">Nome Completo*</label>
+            <input type="text" class="auth-input" id="nomeCadastro" required>
+          </div>
+          <div class="auth-form-group">
+            <label for="emailCadastro" class="auth-label">E-mail*</label>
+            <input type="email" class="auth-input" id="emailCadastro" required>
+          </div>
+          <div class="auth-form-group">
+            <label for="telefoneCadastro" class="auth-label">Telefone (apenas números)*</label>
+            <input type="tel" class="auth-input" id="telefoneCadastro" pattern="[0-9]{11}" required>
+          </div>
+          <div class="auth-form-group">
+            <label for="senhaCadastro" class="auth-label">Senha*</label>
+            <input type="password" class="auth-input" id="senhaCadastro" required>
+          </div>
+          <div class="auth-form-group">
+            <label for="confirmarSenha" class="auth-label">Confirmar Senha*</label>
+            <input type="password" class="auth-input" id="confirmarSenha" required>
+          </div>
+          <div class="auth-form-group">
+            <label for="fotoPerfil" class="auth-label">Foto de Perfil</label>
+            <input type="file" id="fotoPerfil" name="fotoPerfil" accept="image/jpeg, image/tiff">
+            <small class="text-muted">Formatos aceitos: .jpg, .png (Máx. 2MB)</small>
+          </div>
+          <div id="cadastroError" class="auth-error alert-danger"></div>
+        </form>
+        <a href="./login.html" class="auth-alternate-link">Já tem uma conta? Fazer login</a>
+      </div>
+      <div class="auth-footer">
+        <button type="button" class="auth-btn auth-btn-secondary" data-dismiss="modal">
+          Cancelar
+        </button>
+        <button type="button" class="auth-btn auth-btn-primary" id="submit-cadastro">
+          Criar Conta
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container container-fluid">
+      <div class="footer-sections d-flex justify-content-between flex-wrap">
+        <div class="footer-follow">
+          <h4>Siga-nos</h4>
+          <ul class="social-links d-flex">
+            <a href="https://instagram.com/_felipehz">
+              <img src="../static/svgs/instagram.svg" alt="Instagram" /></a>
+            <a href="https://github.com/GokurSenai">
+              <img src="../static/svgs/github.svg" alt="Github" /></a>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contato</h4>
+          <ul>
+            <li>📱 4124 1245</li>
+            <li>📧 contato@barbearia.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <p>&copy; 2024 Razor Realm. Todos os direitos reservados.</p>
+      <p>Desenvolvido pela equipe Razor Realm Senai.</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+  <script src="../static/js/globals.js"></script>
+  <script src="../static/js/about.js"></script>
+  <script src="../static/js/cookies.js"></script>
+  <script src="../static/js/index.js"></script>
+  <script src="../static/js/auth.js"></script>
+  <script src="../static/js/formater.js"></script>
+</body>
+
+</html>

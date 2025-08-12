@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Pedidos - Razor Realm</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../static/css/cabecalho.css">
+    <link rel="stylesheet" href="../static/css/index.css">
+    <link rel="stylesheet" href="../static/css/meus-pedidos.css">
+</head>
+
+<body>
+    <main class=".container">
+        <section class="hero" name="white">
+            <div class="hero-content">
+                <h1 class="page-title">Meus Pedidos</h1>
+                <hr><br>
+                <div class="order-status-filter">
+                    <button class="btn-filter active" data-status="all">Todos</button>
+                    <button class="btn-filter" data-status="pendente">Pendentes</button>
+                    <button class="btn-filter" data-status="aprovado">Aprovados</button>
+                    <button class="btn-filter" data-status="comprado">Comprados</button>
+                    <button class="btn-filter" data-status="em_desenvolvimento">Em Desenvolvimento</button>
+                    <button class="btn-filter" data-status="concluido">Concluídos</button>
+                    <button class="btn-filter" data-status="recusado">Recusados</button>
+                </div>
+
+                <div id="orders-container" class="orders-list">
+                    <!-- Os pedidos serão carregados dinamicamente aqui -->
+                    <div class="loading-spinner">
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="sr-only">Carregando...</span>
+                        </div>
+                        <p>Carregando seus pedidos...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="hero" name="white">
+            <div class="hero-content">
+                <h1>Meus histórico de templates adquiridos</h1>
+                <hr><br>
+                <table id="tabela-encomendas">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Data do Pedido</th>
+                            <th>Itens</th>
+                            <th>Valor Total</th>
+                            <th>Status Atual</th>
+                            <th>Ação</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpo-tabela-templates">
+
+                    </tbody>
+
+                </table>
+                <div class="hero-content" id="historico-templates">
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container container-fluid">
+            <div class="footer-sections d-flex justify-content-between flex-wrap">
+                <div class="footer-follow">
+                    <h4>Siga-nos</h4>
+                    <ul class="social-links d-flex">
+                        <a href="https://instagram.com/_felipehz"><img src="../static/svgs/instagram.svg"
+                                alt="Instagram"></a>
+                        <a href="https://github.com/GokurSenai"><img src="../static/svgs/github.svg" alt="Github"></a>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>📱 4124 1245</li>
+                        <li>📧 contato@barbearia.com</li>
+                    </ul>
+                </div>
+            </div>
+            <p>&copy; 2024 Razor Realm. Todos os direitos reservados.</p>
+            <p>Desenvolvido pela equipe Razor Realm Senai.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap -->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <!-- Scripts -->
+    <script src="../static/js/globals.js"></script>
+    <script src="../static/js/auth.js"></script>
+    <script src="../static/js/header.js"></script>
+    <script src="../static/js/meus-pedidos.js"></script>
+</body>
+
+</html>

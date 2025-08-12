@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nós</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="../static/css/index.css">
+  <link rel="stylesheet" href="../static/css/cabecalho.css">
+</head>
+
+<body>
+  <main class="container-fluid">
+    <section class="hero" name="white">
+      <div class="rowList">
+        <div>
+          <h1><big>Sobre Nós</big></h1>
+          <p>Bem-vindo à Razor Realm, onde a criatividade digital encontra o futurismo. Especializados em templates de
+            sites voltados para barbearias, nosso objetivo é transformar cada barbearia em um espaço virtual tão
+            elegante
+            e moderno quanto o ambiente físico.
+          </p>
+        </div>
+        <div class="about-container ">
+          <div id="history" class="about-content active">
+            <h1>Nosso Conceito</h1>
+            <p>Acreditamos que a identidade de uma barbearia vai além das tesouras e navalhas. Criamos soluções digitais
+              sob medida, com designs arrojados e funcionalidades intuitivas, para que cada cliente tenha uma presença
+              online marcante. Nossos templates são fáceis de personalizar, responsivos e pensados para destacar o
+              estilo
+              único de cada barbearia.</p>
+          </div>
+
+          <div id="ambiente" class="about-content">
+            <h1>O Ambiente</h1>
+            <p>Nossos designs são inspirados na estética futurista, com elementos minimalistas, tipografia sofisticada e
+              animações fluidas. Cada template é uma porta de entrada para um mundo virtual envolvente, proporcionando
+              aos
+              clientes uma experiência de navegação impecável, do agendamento online até a interação nas redes sociais.
+            </p>
+          </div>
+
+          <div id="compromisso" class="about-content">
+            <h1>Compromisso</h1>
+            <p>Na Razor Realm, qualidade e inovação caminham juntas. Nossa equipe está sempre em busca das últimas
+              tendências de design e tecnologia para garantir que cada barbearia tenha um site que não apenas
+              impressiona,
+              mas também converte visitantes em clientes fiéis.</p>
+          </div>
+
+          <div id="about" class="about-content">
+            <h1>About</h1>
+            <p>Proporcionar a melhor experiência em cuidados pessoais, com atendimento diferenciado e ambiente
+              acolhedor.
+            </p>
+          </div>
+
+          <div id="visao" class="about-content">
+            <h1>Nossa Visão</h1>
+            <p>Queremos redefinir o conceito de presença digital para barbearias. Mais do que oferecer templates,
+              criamos
+              pontes entre o estilo clássico e o futurista, ajudando barbearias a se destacarem no mundo online com
+              personalidade e profissionalismo.
+            </p>
+          </div>
+
+          <br>
+          <div class="about-tabs">
+            <div class="about-tab active" onclick="showContent('history')">Nosso Conceito</div>
+            <div class="about-tab" onclick="showContent('ambiente')">Ambiente</div>
+            <div class="about-tab" onclick="showContent('compromisso')">Missão</div>
+            <div class="about-tab" onclick="showContent('about')">About</div>
+            <div class="about-tab" onclick="showContent('visao')">Visão</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero container-fluid d-flex align-items-center py-4 justify-content-center" name="gray">
+      <div class="hero-content">
+        <h1>Junte-se a Nós</h1>
+        <p>Seja parte da revolução digital. Explore a Razor Realm e descubra como podemos elevar a presença online da
+          sua barbearia a um novo patamar. Estamos prontos para criar o futuro com você!</p>
+        <br>
+        <p><a href="../html/services.html" class="btn btn-primary btn-play">CONHEÇA TODOS OS SERVIÇOS</a></p>
+      </div>
+    </section>
+    <h1>Nossa Localização</h1>
+    <div class="map-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3755.0347151965534!2d-47.94044552386068!3d-19.753679632844076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94bad036dc90da0b%3A0x7d51e2721bc7f52e!2sCentro%20de%20Forma%C3%A7%C3%A3o%20Profissional%20Fidelis%20Reis%20-%20SENAI%20Uberaba!5e0!3m2!1spt-BR!2sbr!4v1730160994964!5m2!1spt-BR!2sbr"
+        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container container-fluid">
+      <div class="footer-sections d-flex justify-content-between flex-wrap">
+        <div class="footer-follow">
+          <h4>Siga-nos</h4>
+          <ul class="social-links d-flex">
+            <a href="https://instagram.com/_felipehz">
+              <img src="../static/svgs/instagram.svg" alt="Instagram"></a>
+            <a href="https://github.com/GokurSenai">
+              <img src="../static/svgs/github.svg" alt="Github"></a>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contato</h4>
+          <ul>
+            <li>📱 4124 1245</li>
+            <li>📧 contato@barbearia.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <p>&copy; 2024 Razor Realm. Todos os direitos reservados.</p>
+      <p>Desenvolvido pela equipe Razor Realm Senai.</p>
+    </div>
+  </footer>
+
+    <!-- Bootstrap-->
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <!-- Scripts-->
+    <script src="../static/js/cookies.js"></script>
+    <script src="../static/js/about.js"></script>
+    <script src="../static/js/globals.js"></script>
+    <script src="../static/js/header.js"></script>
+    <script src="../static/js/auth.js"></script>
+    <script src="../static/js/index.js"></script>
+</body>
+
+</html>
